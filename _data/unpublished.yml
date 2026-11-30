@@ -25,7 +25,7 @@ main:
 
   - title: Code Comprehension then Auditing for Unsupervised LLM Evaluation 
     authors: <strong>Bhrij Patel</strong>, Souradip Chakraborty, Mengdi Wang, Dinesh Manocha, Amrit Singh Bedi
-    conference_short: P:repritn
+    conference_short: Preprint
     pdf: https://arxiv.org/pdf/2410.03131
     # page: https://gamma.umd.edu/stltransfer/
     image: ./assets/img/cocoa.png
