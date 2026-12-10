@@ -6,7 +6,7 @@ layout: homepage
 
 
 I am Bhrij ("Bridge") Patel. I am a fifth-year CS PhD student at the UMD - College Park.
-I am co-advised by [Dr. Dinesh Manocha](https://www.cs.umd.edu/people/dmanocha) as part of the [GAMMA](https://gamma.umd.edu/) lab and by [Dr. Amrit Singh Bedi](https://sites.google.com/view/amritsinghbedi/home) (UCF). My work focuses on theory and practice for <strong>reliable, robust reasoning with suboptimal feedback signals.</strong> These signals can be sparse, noisy, or non-existent. I have also interned at AG2 (formerly AutGen), Qualcomm Research and Emergence AI working on tool-based agents. Before my PhD, I graduated from Duke University ('22), advised by [Dr. Cynthia Rudin](https://www.youtube.com/channel/UCFAkntpj2aOBJ1q4o4FhVwQ/featured) in her [Interpretable ML Lab](https://users.cs.duke.edu/~cynthia/).
+I am co-advised by [Dr. Dinesh Manocha](https://www.cs.umd.edu/people/dmanocha) as part of the [GAMMA](https://gamma.umd.edu/) lab and by [Dr. Amrit Singh Bedi](https://sites.google.com/view/amritsinghbedi/home) (UCF). My work focuses on theory and practice for <strong>reliable, robust reasoning with suboptimal feedback signals.</strong> These signals can be sparse, noisy, or non-existent. I have also interned at Adobe, AG2 (formerly AutGen), Qualcomm Research and Emergence AI working on tool-based agents. Before my PhD, I graduated from Duke University ('22), advised by [Dr. Cynthia Rudin](https://www.youtube.com/channel/UCFAkntpj2aOBJ1q4o4FhVwQ/featured) in her [Interpretable ML Lab](https://users.cs.duke.edu/~cynthia/).
 
 My current research interests:
 <ul>
@@ -32,6 +32,10 @@ My current research interests:
 
 ## News
 <div class="news-container">
+
+<p style="color:blue;">[Sept 2026] Started my return internship at EmergenceAI!</p>
+
+<p style="color:blue;">[June 2026] Started my internship at Adobe Bangalore!</p>
 
 <p style="color:blue;">[April 2026] Qualcomm internship paper accepted to ACL (Findings) 2026!</p>
 
